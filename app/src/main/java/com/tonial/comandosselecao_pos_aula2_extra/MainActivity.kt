@@ -28,5 +28,6 @@ class MainActivity : AppCompatActivity() {
     fun btn2ValidaSenha(view: View) {}
 
     fun btn11CalculaValorTroco(view: View) {}
+    fun btn3ClassificaAltura(view: View) {}
 
 }

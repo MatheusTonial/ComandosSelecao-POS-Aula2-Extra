@@ -3,4 +3,5 @@
     <string name="btn1_verifica_valor_no_intervalo">1 - Verifica valor no intervalo</string>
     <string name="btn11_calcula_valor_de_troco">11 - Calcula valor de troco</string>
     <string name="btn2_valida_senha_correta">2 - Valida senha correta</string>
+    <string name="btn3_classifica_altura">Classifica altura</string>
 </resources>
